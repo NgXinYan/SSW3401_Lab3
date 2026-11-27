@@ -1,0 +1,31 @@
+
+final List<Map<String, String>> flightData = [
+  {
+    'airline': 'Malaysia Airlines',
+    'flightCode': 'MH 123',
+    'departureCity': 'Kuala Lumpur',
+    'departureCode': 'KUL',
+    'departureTime': '08:30',
+    'arrivalCity': 'Tokyo',
+    'arrivalCode': 'NRT',
+    'arrivalTime': '16:20',
+    'date': '15 Dec 2026',
+    'duration': '6h 50m',
+    'seat': '12A',
+    'gate': 'B12',
+  },
+  {
+    'airline': 'AirAsia',
+    'flightCode': 'AK 456',
+    'departureCity': 'Kuala Lumpur',
+    'departureCode': 'KUL',
+    'departureTime': '10:15',
+    'arrivalCity': 'Bali',
+    'arrivalCode': 'DPS',
+    'arrivalTime': '13:20',
+    'date': '20 Dec 2026',
+    'duration': '3h 05m',
+    'seat': '18C',
+    'gate': 'A05',
+  },
+];
